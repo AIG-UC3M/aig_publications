@@ -64,6 +64,26 @@
     "orcid": "0000-0002-0801-199X"
   },
   {
+    "put_code": "237113007",
+    "title": "Towards Clinically Interpretable Dementia Detection from Speech: A SHAP-Based Analysis of Acoustic, Linguistic, and Cognitive Speech Biomarkers",
+    "type": "conference-paper",
+    "journal": "IberSPEECH 2026",
+    "date": "2026-11-18",
+    "year": "2026",
+    "doi": "10.21437/iberspeech.2026-10",
+    "pmid": "",
+    "pmcid": "",
+    "url": "http://dx.doi.org/10.21437/iberspeech.2026-10",
+    "authors": [
+      "Marina Rello-García",
+      "A. Gallardo-Antolín"
+    ],
+    "source": "{'value': 'ASCENSIÓN GALLARDO-ANTOLÍN'}",
+    "raw_type": "conference-paper",
+    "researcher": "ASCENSIÓN GALLARDO-ANTOLÍN",
+    "orcid": "0000-0002-9322-3128"
+  },
+  {
     "put_code": "211061636",
     "title": "The Maturation of AI in Drought Science: A Review of Trends, Pitfalls, and Priorities",
     "type": "journal-article",
@@ -240,6 +260,27 @@
     "pages": "",
     "researcher": "Miguel Ángel Fernández Torres",
     "orcid": "0000-0002-0801-199X"
+  },
+  {
+    "put_code": "237113053",
+    "title": "Concept Bottleneck Models for Explainable Speech-Based Parkinson's Disease Detection",
+    "type": "conference-paper",
+    "journal": "IberSPEECH 2026",
+    "date": "2026-11-18",
+    "year": "2026",
+    "doi": "10.21437/iberspeech.2026-40",
+    "pmid": "",
+    "pmcid": "",
+    "url": "http://dx.doi.org/10.21437/iberspeech.2026-40",
+    "authors": [
+      "Laura Rodrigo-Muñoz",
+      "Emilio Parrado-Hernández",
+      "A. Gallardo-Antolín"
+    ],
+    "source": "{'value': 'ASCENSIÓN GALLARDO-ANTOLÍN'}",
+    "raw_type": "conference-paper",
+    "researcher": "ASCENSIÓN GALLARDO-ANTOLÍN",
+    "orcid": "0000-0002-9322-3128"
   },
   {
     "put_code": "212911179",
@@ -502,6 +543,29 @@
     "raw_type": "journal-article",
     "researcher": "Carmen Peláez-Moreno",
     "orcid": "0000-0003-1425-6763"
+  },
+  {
+    "put_code": "237112811",
+    "title": "Explainable Feature Selection for Dementia Recognition from Acoustic and Linguistic Cues",
+    "type": "conference-paper",
+    "journal": "Proceedings of the 11th Convention of the European Acoustics Association Forum Acusticum / EuroNoise 2025",
+    "date": "2025-12-25",
+    "year": "2025",
+    "doi": "10.61782/fa.2025.0380",
+    "pmid": "",
+    "pmcid": "",
+    "url": "http://dx.doi.org/10.61782/fa.2025.0380",
+    "authors": [
+      "A. Gallardo-Antolín",
+      "Irati Oiza-Zapata",
+      "Javier Ferreiros-López",
+      "Fernando Fernández-Martínez",
+      "Rubén San-Segundo"
+    ],
+    "source": "{'value': 'ASCENSIÓN GALLARDO-ANTOLÍN'}",
+    "raw_type": "conference-paper",
+    "researcher": "ASCENSIÓN GALLARDO-ANTOLÍN",
+    "orcid": "0000-0002-9322-3128"
   },
   {
     "put_code": "192707628",
