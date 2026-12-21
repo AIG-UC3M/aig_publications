@@ -1,5 +1,25 @@
 [
   {
+    "put_code": "237113007",
+    "title": "Towards Clinically Interpretable Dementia Detection from Speech: A SHAP-Based Analysis of Acoustic, Linguistic, and Cognitive Speech Biomarkers",
+    "type": "conference-paper",
+    "journal": "IberSPEECH 2026",
+    "date": "2026-11-18",
+    "year": "2026",
+    "doi": "10.21437/iberspeech.2026-10",
+    "pmid": "",
+    "pmcid": "",
+    "url": "http://dx.doi.org/10.21437/iberspeech.2026-10",
+    "authors": [
+      "Marina Rello-García",
+      "Ascensión Gallardo-Antolín"
+    ],
+    "source": "{'value': 'ASCENSIÓN GALLARDO-ANTOLÍN'}",
+    "raw_type": "conference-paper",
+    "researcher": "ASCENSIÓN GALLARDO-ANTOLÍN",
+    "orcid": "0000-0002-9322-3128"
+  },
+  {
     "put_code": "",
     "title": "The Risks of Imperfect Knowledge: Reliability Trade-Offs in Physics-Aware Neural Networks for Climate Projections",
     "type": "conference-paper",
@@ -23,6 +43,27 @@
     "bibtex_key": "MZhang2026_4",
     "booktitle": "Artificial Neural Networks and Machine Learning – ICANN 2026 (Lecture Notes in Computer Science)",
     "pages": "729--740"
+  },
+  {
+    "put_code": "237113053",
+    "title": "Concept Bottleneck Models for Explainable Speech-Based Parkinson's Disease Detection",
+    "type": "conference-paper",
+    "journal": "IberSPEECH 2026",
+    "date": "2026-11-18",
+    "year": "2026",
+    "doi": "10.21437/iberspeech.2026-40",
+    "pmid": "",
+    "pmcid": "",
+    "url": "http://dx.doi.org/10.21437/iberspeech.2026-40",
+    "authors": [
+      "Laura Rodrigo-Muñoz",
+      "Emilio Parrado-Hernández",
+      "Ascensión Gallardo-Antolín"
+    ],
+    "source": "{'value': 'ASCENSIÓN GALLARDO-ANTOLÍN'}",
+    "raw_type": "conference-paper",
+    "researcher": "ASCENSIÓN GALLARDO-ANTOLÍN",
+    "orcid": "0000-0002-9322-3128"
   },
   {
     "put_code": "216208303",
@@ -49,16 +90,16 @@
     "orcid": "0000-0003-1425-6763"
   },
   {
-    "put_code": "",
+    "put_code": "237112811",
     "title": "Explainable Feature Selection for Dementia Recognition from Acoustic and Linguistic Cues",
     "type": "conference-paper",
     "journal": "Forum Acusticum Euronoise",
-    "date": "",
+    "date": "2025-12-25",
     "year": "2025",
-    "doi": "",
+    "doi": "10.61782/fa.2025.0380",
     "pmid": "",
     "pmcid": "",
-    "url": "",
+    "url": "http://dx.doi.org/10.61782/fa.2025.0380",
     "authors": [
       "Gallardo Antolín, A.",
       "Oiza-Zapata, I.",
@@ -68,8 +109,8 @@
     ],
     "source": "conferences_no.bib",
     "raw_type": "inproceedings",
-    "researcher": "",
-    "orcid": "",
+    "researcher": "ASCENSIÓN GALLARDO-ANTOLÍN",
+    "orcid": "0000-0002-9322-3128",
     "bibtex_key": "AGallardoAntolin2025_1",
     "booktitle": "Forum Acusticum Euronoise"
   },

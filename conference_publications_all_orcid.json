@@ -2578,6 +2578,47 @@
     "orcid": "0000-0002-6437-914X"
   },
   {
+    "put_code": "237113053",
+    "title": "Concept Bottleneck Models for Explainable Speech-Based Parkinson's Disease Detection",
+    "type": "conference-paper",
+    "journal": "IberSPEECH 2026",
+    "date": "2026-11-18",
+    "year": "2026",
+    "doi": "10.21437/iberspeech.2026-40",
+    "pmid": "",
+    "pmcid": "",
+    "url": "http://dx.doi.org/10.21437/iberspeech.2026-40",
+    "authors": [
+      "Laura Rodrigo-Muñoz",
+      "Emilio Parrado-Hernández",
+      "Ascensión Gallardo-Antolín"
+    ],
+    "source": "{'value': 'ASCENSIÓN GALLARDO-ANTOLÍN'}",
+    "raw_type": "conference-paper",
+    "researcher": "ASCENSIÓN GALLARDO-ANTOLÍN",
+    "orcid": "0000-0002-9322-3128"
+  },
+  {
+    "put_code": "237113007",
+    "title": "Towards Clinically Interpretable Dementia Detection from Speech: A SHAP-Based Analysis of Acoustic, Linguistic, and Cognitive Speech Biomarkers",
+    "type": "conference-paper",
+    "journal": "IberSPEECH 2026",
+    "date": "2026-11-18",
+    "year": "2026",
+    "doi": "10.21437/iberspeech.2026-10",
+    "pmid": "",
+    "pmcid": "",
+    "url": "http://dx.doi.org/10.21437/iberspeech.2026-10",
+    "authors": [
+      "Marina Rello-García",
+      "Ascensión Gallardo-Antolín"
+    ],
+    "source": "{'value': 'ASCENSIÓN GALLARDO-ANTOLÍN'}",
+    "raw_type": "conference-paper",
+    "researcher": "ASCENSIÓN GALLARDO-ANTOLÍN",
+    "orcid": "0000-0002-9322-3128"
+  },
+  {
     "put_code": "212363046",
     "title": "Deep learning for human activity recognition: A comprehensive review of architectures, performance, and challenges across five sensory datasets",
     "type": "journal-article",
@@ -2616,6 +2657,29 @@
     ],
     "source": "{'value': 'Crossref'}",
     "raw_type": "journal-article",
+    "researcher": "ASCENSIÓN GALLARDO-ANTOLÍN",
+    "orcid": "0000-0002-9322-3128"
+  },
+  {
+    "put_code": "237112811",
+    "title": "Explainable Feature Selection for Dementia Recognition from Acoustic and Linguistic Cues",
+    "type": "conference-paper",
+    "journal": "Proceedings of the 11th Convention of the European Acoustics Association Forum Acusticum / EuroNoise 2025",
+    "date": "2025-12-25",
+    "year": "2025",
+    "doi": "10.61782/fa.2025.0380",
+    "pmid": "",
+    "pmcid": "",
+    "url": "http://dx.doi.org/10.61782/fa.2025.0380",
+    "authors": [
+      "Ascensión Gallardo-Antolín",
+      "Irati Oiza-Zapata",
+      "Javier Ferreiros-López",
+      "Fernando Fernández-Martínez",
+      "Rubén San-Segundo"
+    ],
+    "source": "{'value': 'ASCENSIÓN GALLARDO-ANTOLÍN'}",
+    "raw_type": "conference-paper",
     "researcher": "ASCENSIÓN GALLARDO-ANTOLÍN",
     "orcid": "0000-0002-9322-3128"
   },
